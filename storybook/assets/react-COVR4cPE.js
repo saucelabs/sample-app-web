@@ -1,0 +1,1 @@
+import{Jt as e,Yt as t}from"./DocsRenderer-JROSPFPF-BnaAbt4x.js";e();export{t as MDXProvider};
